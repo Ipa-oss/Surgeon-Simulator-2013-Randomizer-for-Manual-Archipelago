@@ -182,19 +182,25 @@
     {
       "count": 1,
       "name": "Sickle Teeth Scraper",
-      "category": [],
+      "category": [
+        "Tooth Scrapers"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Curved Teeth Scraper",
-      "category": [],
+      "category": [
+        "Tooth Scrapers"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Straight Teeth Scraper",
-      "category": [],
+      "category": [
+        "Tooth Scrapers"
+      ],
       "progression": true
     },
     {

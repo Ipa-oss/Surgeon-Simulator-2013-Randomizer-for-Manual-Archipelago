@@ -14,9 +14,10 @@
       "item_categories": [
         "Scalpels",
         "Scissors",
-        "Bone Removal Tools"
+        "Bone Removal Tools",
+        "Tooth Scrapers"
       ],
-      "random": 3
+      "random": 4
     }
   ]
 }

@@ -65,7 +65,7 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Operating Room Teeth Transplant| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1|)"
+    "requires": "|Unlock Operating Room Teeth Transplant| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1|)"
   },
   "Corridor: Heart Transplant": {
     "starting": false,
@@ -100,7 +100,7 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Corridor Teeth Transplant| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1|)"
+    "requires": "|Unlock Corridor Teeth Transplant| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1|)"
   },
   "Ambulance: Heart Transplant": {
     "starting": false,
@@ -135,7 +135,7 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Teeth Transplant| AND (|@Standard Scalpels:1| OR |Gullet Knife| OR |Rounded Scissors| OR |Hatchet|)"
+    "requires": "|Unlock Ambulance Teeth Transplant| AND (|@Standard Scalpels:1| OR |Gullet Knife| OR |Rounded Scissors| OR |Hatchet| OR |@Tooth Scrapers:1|)"
   },
   "Space: Heart Transplant": {
     "starting": false,
@@ -170,7 +170,7 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Teeth Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors|)"
+    "requires": "|Unlock Space Teeth Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |@Tooth Scrapers:1|)"
   },
   "Outer Space: Pewdsball Transplant": {
     "starting": false,
