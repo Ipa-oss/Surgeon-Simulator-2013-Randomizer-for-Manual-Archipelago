@@ -1,0 +1,551 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": "2",
+      "name": "Progressive Writing Tool",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Hammer",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Drill",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Bonesaw",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Buzzsaw",
+      "category": [
+        "Standard Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Fire Extinguisher",
+      "category": [
+        "Ambulance Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Oxygen Tank",
+      "category": [
+        "Ambulance Bone Removal Tool"
+      ],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Hatchet",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Tiny Hammer",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": "1",
+      "name": "Thumper",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tweezers",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Scissors",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Angled Scissors",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Laser",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Kidney Knife",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Lancet",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Gut Scalpel",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Heart Scalpel/Eye Scalpel A",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Detachable Scalpel",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Eye Scalpel",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Gullet Knife",
+      "category": [
+        "Scalpels"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sickle Teeth Scraper",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Curved Teeth Scraper",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Straight Teeth Scraper",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Spoons",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Quad Saw",
+      "category": [],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Green Syringe",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Blue Syringe",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 1",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 2",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 3",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 4",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 5",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 6",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Know Your Syringes",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Bottle of Pills",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Radio",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Nigel's Watch",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Empty Bottle",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Notepad",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Cups",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Mugs",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Plug Outlets",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Highlighters",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Markers",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Glue Stick",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Electric Razor",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Dental Mirror",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Deep Dungeons of Doom",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Credits",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Surgeon Simulator Touch",
+      "category": [],
+      "filler": true
+    },
+    {
+      "count": "26",
+      "name": "Rank A Transplant",
+      "category": [
+        "Victory Item"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Operating Room Heart Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Operating Room Double Kidney Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Operating Room Brain Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Operating Room Eye Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Operating Room Teeth Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Corridor Heart Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Corridor Double Kidney Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Corridor Brain Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Corridor Eye Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Corridor Teeth Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Ambulance Heart Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Ambulance Double Kidney Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Ambulance Brain Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Ambulance Eye Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Ambulance Teeth Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Space Heart Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Space Double Kidney Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Space Brain Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Space Eye Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Space Teeth Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Pewdsball Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Birgirspallex Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Gobbleshaft Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Cubed Trangrifier Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Gavichal Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Unlock Outer Space Robbaloraz Transplant",
+      "category": [
+        "Unlock Item"
+      ],
+      "progression": true
+    }
+  ]
+}

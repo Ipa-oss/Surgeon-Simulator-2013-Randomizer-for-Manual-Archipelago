@@ -1,0 +1,221 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Hospital Lobby": {
+    "starting": true,
+    "connects_to": [
+      "Operating Room: Heart Transplant",
+      "Operating Room: Double Kidney Transplant",
+      "Operating Room: Brain Transplant",
+      "Operating Room: Eye Transplant",
+      "Operating Room: Teeth Transplant",
+      "Corridor: Heart Transplant",
+      "Corridor: Double Kidney Transplant",
+      "Corridor: Brain Transplant",
+      "Corridor: Eye Transplant",
+      "Corridor: Teeth Transplant",
+      "Ambulance: Heart Transplant",
+      "Ambulance: Double Kidney Transplant",
+      "Ambulance: Brain Transplant",
+      "Ambulance: Eye Transplant",
+      "Ambulance: Teeth Transplant",
+      "Space: Heart Transplant",
+      "Space: Double Kidney Transplant",
+      "Space: Brain Transplant",
+      "Space: Eye Transplant",
+      "Space: Teeth Transplant",
+      "Outer Space: Pewdsball Transplant",
+      "Outer Space: Birgirspallex Transplant",
+      "Outer Space: Gobbleshaft Transplant",
+      "Outer Space: Cubed Trangrifier Transplant",
+      "Outer Space: Gavichal Transplant",
+      "Outer Space: Robbaloraz Transplant"
+    ],
+    "requires": ""
+  },
+  "Operating Room: Heart Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Operating Room Heart Transplant| AND |@Scalpels:1| AND |@Standard Bone Removal Tool:1|"
+  },
+  "Operating Room: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Operating Room Double Kidney Transplant| AND |@Scalpels:1|"
+  },
+  "Operating Room: Brain Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Operating Room Brain Transplant| AND ((|@Scalpels:1| AND |@Standard Bone Removal Tool:1|) OR |Hatchet|)"
+  },
+  "Operating Room: Eye Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Operating Room Eye Transplant| AND |@Scalpels:1|"
+  },
+  "Operating Room: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Operating Room Teeth Transplant| AND (|Lancet| OR |Gut Scalpel| OR |Heart Scalpel/Eye Scalpel A| OR |Detachable Scalpel| OR |Eye Scalpel|)"
+  },
+  "Corridor: Heart Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Corridor Heart Transplant| AND |@Scalpels:1| AND |@Standard Bone Removal Tool:1|"
+  },
+  "Corridor: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Corridor Double Kidney Transplant| AND |@Scalpels:1|"
+  },
+  "Corridor: Brain Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Corridor Brain Transplant| AND ((|@Scalpels:1| AND |@Standard Bone Removal Tool:1|) OR |Hatchet|)"
+  },
+  "Corridor: Eye Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Corridor Eye Transplant| AND |@Scalpels:1|"
+  },
+  "Corridor: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Corridor Teeth Transplant| AND (|Lancet| OR |Gut Scalpel| OR |Heart Scalpel/Eye Scalpel A| OR |Detachable Scalpel| OR |Eye Scalpel|)"
+  },
+  "Ambulance: Heart Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Ambulance Heart Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet|)"
+  },
+  "Ambulance: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Ambulance Double Kidney Transplant| AND (|@Scalpels:1| OR |Hatchet|)"
+  },
+  "Ambulance: Brain Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Ambulance Brain Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet|)"
+  },
+  "Ambulance: Eye Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Ambulance Eye Transplant| AND |@Scalpels:1|"
+  },
+  "Ambulance: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Ambulance Teeth Transplant| AND (|Lancet| OR |Gut Scalpel| OR |Heart Scalpel/Eye Scalpel A| OR |Detachable Scalpel| OR |Gullet Knife| OR |Hatchet|)"
+  },
+  "Space: Heart Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Space Heart Transplant| AND |@Scalpels:1| AND |@Standard Bone Removal Tool:1|"
+  },
+  "Space: Double Kidney Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Space Double Kidney Transplant| AND (|@Scalpels:1| OR |Hatchet|)"
+  },
+  "Space: Brain Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Space Brain Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Oxygen Tank|)) OR |Hatchet|)"
+  },
+  "Space: Eye Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Space Eye Transplant| AND |@Scalpels:1|"
+  },
+  "Space: Teeth Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Space Teeth Transplant| AND |@Scalpels:1|"
+  },
+  "Outer Space: Pewdsball Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Pewdsball Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Outer Space: Birgirspallex Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Birgirspallex Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Outer Space: Gobbleshaft Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Gobbleshaft Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Outer Space: Cubed Trangrifier Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Outer Space: Gavichal Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Gavichal Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Outer Space: Robbaloraz Transplant": {
+    "starting": false,
+    "connects_to": [
+      "Medical Board Room"
+    ],
+    "requires": "|Unlock Outer Space Robbaloraz Transplant| AND ((|@Scalpels:1| AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet|)"
+  },
+  "Medical Board Room": {
+    "connects_to": [],
+    "requires": "|Rank A Transplant|:5"
+  }
+}

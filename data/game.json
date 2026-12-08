@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "SurgeonSimulator2013",
+  "creator": "Ipaoss",
+  "filler_item_name": "Cotton Swab",
+  "starting_items": [
+    {
+      "item_categories": [
+        "Unlock Item"
+      ],
+      "random": 1
+    },
+    {
+      "item_categories": [
+        "Scalpels",
+        "Standard Bone Removal Tool",
+        "Ambulance Bone Removal Tool"
+      ],
+      "random": 2
+    }
+  ]
+}

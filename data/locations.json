@@ -1,0 +1,1293 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Operating Room: Heart Transplant: Rank D",
+      "region": "Operating Room: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Rank C",
+      "region": "Operating Room: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Rank B",
+      "region": "Operating Room: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Rank A",
+      "region": "Operating Room: Heart Transplant",
+      "victory": false,
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Victory",
+      "region": "Operating Room: Heart Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Rank A+",
+      "region": "Operating Room: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Heart Transplant: Rank A++",
+      "region": "Operating Room: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank D",
+      "region": "Operating Room: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank C",
+      "region": "Operating Room: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank B",
+      "region": "Operating Room: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank A",
+      "region": "Operating Room: Double Kidney Transplant",
+      "victory": false,
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Victory",
+      "region": "Operating Room: Double Kidney Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank A+",
+      "region": "Operating Room: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Double Kidney Transplant: Rank A++",
+      "region": "Operating Room: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank D",
+      "region": "Operating Room: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank C",
+      "region": "Operating Room: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank B",
+      "region": "Operating Room: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank A",
+      "region": "Operating Room: Brain Transplant",
+      "victory": false,
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Victory",
+      "region": "Operating Room: Brain Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank A+",
+      "region": "Operating Room: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Brain Transplant: Rank A++",
+      "region": "Operating Room: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank D",
+      "region": "Operating Room: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank C",
+      "region": "Operating Room: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank B",
+      "region": "Operating Room: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank A",
+      "region": "Operating Room: Eye Transplant",
+      "victory": false,
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Victory",
+      "region": "Operating Room: Eye Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank A+",
+      "region": "Operating Room: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Eye Transplant: Rank A++",
+      "region": "Operating Room: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank D",
+      "region": "Operating Room: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank C",
+      "region": "Operating Room: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank B",
+      "region": "Operating Room: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank A",
+      "region": "Operating Room: Teeth Transplant",
+      "victory": false,
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Victory",
+      "region": "Operating Room: Teeth Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank A+",
+      "region": "Operating Room: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Operating Room: Teeth Transplant: Rank A++",
+      "region": "Operating Room: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank D",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank C",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank B",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank A",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Victory",
+      "region": "Corridor: Heart Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank A+",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Heart Transplant: Rank A++",
+      "region": "Corridor: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank D",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank C",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank B",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank A",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Victory",
+      "region": "Corridor: Double Kidney Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank A+",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Double Kidney Transplant: Rank A++",
+      "region": "Corridor: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank D",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank C",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank B",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank A",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Victory",
+      "region": "Corridor: Brain Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank A+",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Brain Transplant: Rank A++",
+      "region": "Corridor: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank D",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank C",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank B",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank A",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Victory",
+      "region": "Corridor: Eye Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank A+",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Eye Transplant: Rank A++",
+      "region": "Corridor: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank D",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank C",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank B",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank A",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Victory",
+      "region": "Corridor: Teeth Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank A+",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Corridor: Teeth Transplant: Rank A++",
+      "region": "Corridor: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank D",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank C",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank B",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank A",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Victory",
+      "region": "Ambulance: Heart Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank A+",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Heart Transplant: Rank A++",
+      "region": "Ambulance: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank D",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank C",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank B",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank A",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Victory",
+      "region": "Ambulance: Double Kidney Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank A+",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Double Kidney Transplant: Rank A++",
+      "region": "Ambulance: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank D",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank C",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank B",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank A",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Victory",
+      "region": "Ambulance: Brain Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank A+",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Brain Transplant: Rank A++",
+      "region": "Ambulance: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank D",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank C",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank B",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank A",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Victory",
+      "region": "Ambulance: Eye Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank A+",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Eye Transplant: Rank A++",
+      "region": "Ambulance: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank D",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank C",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank B",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank A",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Victory",
+      "region": "Ambulance: Teeth Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank A+",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Ambulance: Teeth Transplant: Rank A++",
+      "region": "Ambulance: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Rank D",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Rank C",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Rank B",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Rank A",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Victory",
+      "region": "Space: Heart Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Space: Heart Transplant: Rank A+",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Heart Transplant: Rank A++",
+      "region": "Space: Heart Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank D",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank C",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank B",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank A",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Victory",
+      "region": "Space: Double Kidney Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank A+",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Double Kidney Transplant: Rank A++",
+      "region": "Space: Double Kidney Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Rank D",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Rank C",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Rank B",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Rank A",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Victory",
+      "region": "Space: Brain Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Space: Brain Transplant: Rank A+",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Brain Transplant: Rank A++",
+      "region": "Space: Brain Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Rank D",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Rank C",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Rank B",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Rank A",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Victory",
+      "region": "Space: Eye Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Space: Eye Transplant: Rank A+",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Eye Transplant: Rank A++",
+      "region": "Space: Eye Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank D",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank C",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank B",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank A",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Victory",
+      "region": "Space: Teeth Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank A+",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Space: Teeth Transplant: Rank A++",
+      "region": "Space: Teeth Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank D",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank C",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank B",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank A",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Victory",
+      "region": "Outer Space: Pewdsball Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank A+",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Pewdsball Transplant: Rank A++",
+      "region": "Outer Space: Pewdsball Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank D",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank C",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank B",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank A",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Victory",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank A+",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Birgirspallex Transplant: Rank A++",
+      "region": "Outer Space: Birgirspallex Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank D",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank C",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank B",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank A",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Victory",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank A+",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gobbleshaft Transplant: Rank A++",
+      "region": "Outer Space: Gobbleshaft Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank D",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank C",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank B",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank A",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Victory",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank A+",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Cubed Trangrifier Transplant: Rank A++",
+      "region": "Outer Space: Cubed Trangrifier Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank D",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank C",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank B",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank A",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Victory",
+      "region": "Outer Space: Gavichal Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank A+",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Gavichal Transplant: Rank A++",
+      "region": "Outer Space: Gavichal Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank D",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank C",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank B",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank A",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Victory",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "victory": false,
+      "category": [
+        "Victory Conditions"
+      ],
+      "requires": "",
+      "place_item": [
+        "Rank A Transplant"
+      ]
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank A+",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "Outer Space: Robbaloraz Transplant: Rank A++",
+      "region": "Outer Space: Robbaloraz Transplant",
+      "category": [],
+      "requires": ""
+    },
+    {
+      "name": "5 Rank A Transplants",
+      "victory": true,
+      "category": [],
+      "requires": "|Rank A Transplant|:5",
+      "region": "Medical Board Room"
+    },
+    {
+      "name": "10 Rank A Transplants",
+      "victory": true,
+      "category": [],
+      "requires": "|Rank A Transplant|:10",
+      "region": "Medical Board Room"
+    },
+    {
+      "name": "15 Rank A Transplants",
+      "victory": true,
+      "category": [],
+      "requires": "|Rank A Transplant|:15",
+      "region": "Medical Board Room"
+    },
+    {
+      "name": "20 Rank A Transplants",
+      "victory": true,
+      "category": [],
+      "requires": "|Rank A Transplant|:20",
+      "region": "Medical Board Room"
+    },
+    {
+      "name": "All Rank A Transplants",
+      "victory": true,
+      "category": [],
+      "requires": "|Rank A Transplant|:26",
+      "region": "Medical Board Room"
+    }
+  ]
+}
