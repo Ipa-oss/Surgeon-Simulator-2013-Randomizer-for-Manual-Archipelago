@@ -13,10 +13,10 @@
     {
       "item_categories": [
         "Scalpels",
-        "Standard Bone Removal Tool",
-        "Ambulance Bone Removal Tool"
+        "Scissors",
+        "Bone Removal Tools"
       ],
-      "random": 2
+      "random": 3
     }
   ]
 }

@@ -11,6 +11,7 @@
       "count": "1",
       "name": "Hammer",
       "category": [
+        "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
       "progression": true
@@ -19,6 +20,7 @@
       "count": "1",
       "name": "Drill",
       "category": [
+        "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
       "progression": true
@@ -27,6 +29,7 @@
       "count": "1",
       "name": "Bonesaw",
       "category": [
+        "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
       "progression": true
@@ -35,6 +38,7 @@
       "count": "1",
       "name": "Buzzsaw",
       "category": [
+        "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
       "progression": true
@@ -43,6 +47,7 @@
       "count": "1",
       "name": "Fire Extinguisher",
       "category": [
+        "Bone Removal Tools",
         "Ambulance Bone Removal Tool"
       ],
       "progression": true
@@ -51,6 +56,7 @@
       "count": "1",
       "name": "Oxygen Tank",
       "category": [
+        "Bone Removal Tools",
         "Ambulance Bone Removal Tool"
       ],
       "progression": true
@@ -58,19 +64,25 @@
     {
       "count": "1",
       "name": "Hatchet",
-      "category": [],
+      "category": [
+        "Bone Removal Tools"
+      ],
       "progression": true
     },
     {
       "count": "1",
       "name": "Tiny Hammer",
-      "category": [],
+      "category": [
+        "Bone Removal Tools"
+      ],
       "progression": true
     },
     {
       "count": "1",
       "name": "Thumper",
-      "category": [],
+      "category": [
+        "Bone Removal Tools"
+      ],
       "progression": true
     },
     {
@@ -81,14 +93,26 @@
     },
     {
       "count": 1,
-      "name": "Scissors",
-      "category": [],
+      "name": "Rounded Scissors",
+      "category": [
+        "Scissors"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Straight Scissors",
+      "category": [
+        "Scissors"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Angled Scissors",
-      "category": [],
+      "category": [
+        "Scissors"
+      ],
       "progression": true
     },
     {
@@ -107,7 +131,8 @@
       "count": 1,
       "name": "Lancet",
       "category": [
-        "Scalpels"
+        "Scalpels",
+        "Standard Scalpels"
       ],
       "progression": true
     },
@@ -115,7 +140,8 @@
       "count": 1,
       "name": "Gut Scalpel",
       "category": [
-        "Scalpels"
+        "Scalpels",
+        "Standard Scalpels"
       ],
       "progression": true
     },
@@ -123,7 +149,8 @@
       "count": 1,
       "name": "Heart Scalpel/Eye Scalpel A",
       "category": [
-        "Scalpels"
+        "Scalpels",
+        "Standard Scalpels"
       ],
       "progression": true
     },
@@ -131,7 +158,8 @@
       "count": 1,
       "name": "Detachable Scalpel",
       "category": [
-        "Scalpels"
+        "Scalpels",
+        "Standard Scalpels"
       ],
       "progression": true
     },
@@ -171,12 +199,6 @@
     },
     {
       "count": 1,
-      "name": "Spoons",
-      "category": [],
-      "progression": true
-    },
-    {
-      "count": 1,
       "name": "Quad Saw",
       "category": [],
       "progression": true
@@ -190,6 +212,12 @@
     {
       "count": 1,
       "name": "Blue Syringe",
+      "category": [],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Spoons",
       "category": [],
       "useful": true
     },
