@@ -1258,35 +1258,35 @@
       "name": "5 Rank A Transplants",
       "victory": true,
       "category": [],
-      "requires": "|Rank A Transplant|:5",
+      "requires": "|Rank A Transplant:5|",
       "region": "Medical Board Room"
     },
     {
       "name": "10 Rank A Transplants",
       "victory": true,
       "category": [],
-      "requires": "|Rank A Transplant|:10",
+      "requires": "|Rank A Transplant:10|",
       "region": "Medical Board Room"
     },
     {
       "name": "15 Rank A Transplants",
       "victory": true,
       "category": [],
-      "requires": "|Rank A Transplant|:15",
+      "requires": "|Rank A Transplant:15|",
       "region": "Medical Board Room"
     },
     {
       "name": "20 Rank A Transplants",
       "victory": true,
       "category": [],
-      "requires": "|Rank A Transplant|:20",
+      "requires": "|Rank A Transplant:20|",
       "region": "Medical Board Room"
     },
     {
       "name": "All Rank A Transplants",
       "victory": true,
       "category": [],
-      "requires": "|Rank A Transplant|:26",
+      "requires": "|Rank A Transplant:26|",
       "region": "Medical Board Room"
     }
   ]
