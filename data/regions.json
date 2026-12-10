@@ -44,28 +44,28 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Operating Room Double Kidney Transplant| AND (|@Scalpels:1| OR |@Scissors:1| OR |Kidney Knife|)"
+    "requires": "|Unlock Operating Room Double Kidney Transplant| AND (|@Scalpels:1| OR |@Scissors:1| OR |Kidney Knife| OR |Laser|)"
   },
   "Operating Room: Brain Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Operating Room Brain Transplant| AND (((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND |@Standard Bone Removal Tool:1|) OR |Hatchet|)"
+    "requires": "|Unlock Operating Room Brain Transplant| AND (((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND |@Standard Bone Removal Tool:1|) OR |Hatchet| OR |Laser|)"
   },
   "Operating Room: Eye Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Operating Room Eye Transplant| AND (|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors|)"
+    "requires": "|Unlock Operating Room Eye Transplant| AND ((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors|) OR (|Progressive Writing Tool:1| AND (|Hatchet| OR |Laser|)))"
   },
   "Operating Room: Teeth Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Operating Room Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1| OR |Kidney Knife|)"
+    "requires": "|Unlock Operating Room Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1| OR |Kidney Knife| OR |Laser|)"
   },
   "Corridor: Heart Transplant": {
     "starting": false,
@@ -79,140 +79,140 @@
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Corridor Double Kidney Transplant| AND (|@Scalpels:1| OR |@Scissors:1| OR |Kidney Knife|)"
+    "requires": "|Unlock Corridor Double Kidney Transplant| AND (|@Scalpels:1| OR |@Scissors:1| OR |Kidney Knife| OR |Laser|)"
   },
   "Corridor: Brain Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Corridor Brain Transplant| AND (((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND |@Standard Bone Removal Tool:1|) OR |Hatchet|)"
+    "requires": "|Unlock Corridor Brain Transplant| AND (((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND |@Standard Bone Removal Tool:1|) OR |Hatchet| OR |Laser|)"
   },
   "Corridor: Eye Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Corridor Eye Transplant| AND (|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors|)"
+    "requires": "|Unlock Corridor Eye Transplant| AND ((|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors|) OR (|Progressive Writing Tool:1| AND (|Hatchet| OR |Laser|)))"
   },
   "Corridor: Teeth Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Corridor Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1| OR |Kidney Knife|)"
+    "requires": "|Unlock Corridor Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Eye Scalpel| OR |@Scissors:1| OR |@Tooth Scrapers:1| OR |Kidney Knife| OR |Laser|)"
   },
   "Ambulance: Heart Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Heart Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors|) AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet|)"
+    "requires": "|Unlock Ambulance Heart Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors|) AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet| OR |Laser|)"
   },
   "Ambulance: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Double Kidney Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Straight Scissors| OR |Hatchet| OR |Kidney Knife|)"
+    "requires": "|Unlock Ambulance Double Kidney Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Straight Scissors| OR |Hatchet| OR |Kidney Knife| OR |Laser|)"
   },
   "Ambulance: Brain Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Brain Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Straight Scissors|) AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet|)"
+    "requires": "|Unlock Ambulance Brain Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Straight Scissors|) AND (|@Standard Bone Removal Tool:1| OR |@Ambulance Bone Removal Tool:1|)) OR |Hatchet| OR |Laser|)"
   },
   "Ambulance: Eye Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Eye Transplant| AND (|@Scalpels:1| OR |Rounded Scissors|)"
+    "requires": "|Unlock Ambulance Eye Transplant| AND ((|@Scalpels:1| OR |Rounded Scissors|) OR (|Progressive Writing Tool:1| AND (|Hatchet| OR |Laser|)))"
   },
   "Ambulance: Teeth Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Ambulance Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Gullet Knife| OR |Rounded Scissors| OR |Hatchet| OR |@Tooth Scrapers:1|)"
+    "requires": "|Unlock Ambulance Teeth Transplant| AND |Tweezers| AND (|@Standard Scalpels:1| OR |Gullet Knife| OR |Rounded Scissors| OR |Hatchet| OR |@Tooth Scrapers:1| OR |Laser|)"
   },
   "Space: Heart Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Heart Transplant| AND (|@Scalpels:1| OR |Rounded Scissors|) AND |@Standard Bone Removal Tool:1|"
+    "requires": "|Unlock Space Heart Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors|) AND |@Standard Bone Removal Tool:1|) OR |Laser|)"
   },
   "Space: Double Kidney Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Double Kidney Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Hatchet| OR |Kidney Knife|)"
+    "requires": "|Unlock Space Double Kidney Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Hatchet| OR |Kidney Knife| OR |Laser|)"
   },
   "Space: Brain Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Brain Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Oxygen Tank|)) OR |Hatchet|)"
+    "requires": "|Unlock Space Brain Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Oxygen Tank|)) OR |Hatchet| OR |Laser|)"
   },
   "Space: Eye Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Eye Transplant| AND (|@Scalpels:1| OR |@Scissors:1|)"
+    "requires": "|Unlock Space Eye Transplant| AND ((|@Scalpels:1| OR |@Scissors:1|) OR (|Progressive Writing Tool:1| AND (|Hatchet| OR |Laser| OR |Kidney Knife|)))"
   },
   "Space: Teeth Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Space Teeth Transplant| AND |Tweezers| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |@Tooth Scrapers:1|)"
+    "requires": "|Unlock Space Teeth Transplant| AND |Tweezers| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |@Tooth Scrapers:1| OR |Laser|)"
   },
   "Outer Space: Pewdsball Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Pewdsball Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Pewdsball Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Outer Space: Birgirspallex Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Birgirspallex Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Birgirspallex Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Outer Space: Gobbleshaft Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Gobbleshaft Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Gobbleshaft Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Outer Space: Cubed Trangrifier Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Cubed Trangrifier Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Outer Space: Gavichal Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Gavichal Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Gavichal Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Outer Space: Robbaloraz Transplant": {
     "starting": false,
     "connects_to": [
       "Medical Board Room"
     ],
-    "requires": "|Unlock Outer Space Robbaloraz Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw|)"
+    "requires": "|Unlock Outer Space Robbaloraz Transplant| AND (((|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|) AND (|@Standard Bone Removal Tool:1| OR |Thumper|)) OR |Hatchet| OR |Quad Saw| OR |Laser|)"
   },
   "Medical Board Room": {
     "connects_to": [],

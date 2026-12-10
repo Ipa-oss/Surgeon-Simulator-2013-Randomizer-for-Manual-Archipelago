@@ -1,1 +1,26 @@
-{}
+{
+    "Starting Items": {
+        "hidden": true
+    },
+    "Bone Removal Tools": {
+        "hidden": true
+    },
+    "Standard Bone Removal Tool": {
+        "hidden": true
+    },
+    "Ambulance Bone Removal Tool": {
+        "hidden": true
+    },
+    "Scissors": {
+        "hidden": true
+    },
+    "Scalpels": {
+        "hidden": true
+    },
+    "Standard Scalpels": {
+        "hidden": true
+    },
+    "Tooth Scrapers": {
+        "hidden": true
+    }
+}

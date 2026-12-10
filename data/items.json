@@ -4,13 +4,18 @@
     {
       "count": "2",
       "name": "Progressive Writing Tool",
-      "category": [],
+      "category": [
+        "Starting Items",
+        "Poke"
+      ],
       "progression": true
     },
     {
       "count": "1",
       "name": "Hammer",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
@@ -20,6 +25,8 @@
       "count": "1",
       "name": "Drill",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
@@ -29,6 +36,8 @@
       "count": "1",
       "name": "Bonesaw",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
@@ -38,6 +47,8 @@
       "count": "1",
       "name": "Buzzsaw",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Standard Bone Removal Tool"
       ],
@@ -47,6 +58,8 @@
       "count": "1",
       "name": "Fire Extinguisher",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Ambulance Bone Removal Tool"
       ],
@@ -56,6 +69,8 @@
       "count": "1",
       "name": "Oxygen Tank",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools",
         "Ambulance Bone Removal Tool"
       ],
@@ -65,6 +80,8 @@
       "count": "1",
       "name": "Hatchet",
       "category": [
+        "Starting Items",
+        "Blunt and Sharp",
         "Bone Removal Tools"
       ],
       "progression": true
@@ -73,6 +90,8 @@
       "count": "1",
       "name": "Tiny Hammer",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools"
       ],
       "progression": true
@@ -81,6 +100,8 @@
       "count": "1",
       "name": "Thumper",
       "category": [
+        "Starting Items",
+        "Blunt",
         "Bone Removal Tools"
       ],
       "progression": true
@@ -88,13 +109,18 @@
     {
       "count": 1,
       "name": "Tweezers",
-      "category": [],
+      "category": [
+        "Starting Items",
+        "Misc Important"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Rounded Scissors",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scissors"
       ],
       "progression": true
@@ -103,6 +129,8 @@
       "count": 1,
       "name": "Straight Scissors",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scissors"
       ],
       "progression": true
@@ -111,6 +139,8 @@
       "count": 1,
       "name": "Angled Scissors",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scissors"
       ],
       "progression": true
@@ -118,19 +148,27 @@
     {
       "count": 1,
       "name": "Laser",
-      "category": [],
+      "category": [
+        "Starting Items",
+        "Blunt and Sharp"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Kidney Knife",
-      "category": [],
+      "category": [
+        "Starting Items",
+        "Sharp"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Lancet",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels",
         "Standard Scalpels"
       ],
@@ -140,6 +178,8 @@
       "count": 1,
       "name": "Gut Scalpel",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels",
         "Standard Scalpels"
       ],
@@ -149,6 +189,8 @@
       "count": 1,
       "name": "Heart Scalpel/Eye Scalpel A",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels",
         "Standard Scalpels"
       ],
@@ -158,6 +200,8 @@
       "count": 1,
       "name": "Detachable Scalpel",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels",
         "Standard Scalpels"
       ],
@@ -167,6 +211,8 @@
       "count": 1,
       "name": "Eye Scalpel",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels"
       ],
       "progression": true
@@ -175,6 +221,8 @@
       "count": 1,
       "name": "Gullet Knife",
       "category": [
+        "Starting Items",
+        "Sharp and Poke",
         "Scalpels"
       ],
       "progression": true
@@ -183,6 +231,8 @@
       "count": 1,
       "name": "Sickle Teeth Scraper",
       "category": [
+        "Starting Items",
+        "Sharp",
         "Tooth Scrapers"
       ],
       "progression": true
@@ -191,6 +241,8 @@
       "count": 1,
       "name": "Curved Teeth Scraper",
       "category": [
+        "Starting Items",
+        "Sharp",
         "Tooth Scrapers"
       ],
       "progression": true
@@ -199,6 +251,8 @@
       "count": 1,
       "name": "Straight Teeth Scraper",
       "category": [
+        "Starting Items",
+        "Sharp",
         "Tooth Scrapers"
       ],
       "progression": true
@@ -206,68 +260,89 @@
     {
       "count": 1,
       "name": "Quad Saw",
-      "category": [],
+      "category": [
+        "Starting Items",
+        "Blunt and Sharp"
+      ],
       "progression": true
     },
     {
       "count": 1,
       "name": "Green Syringe",
-      "category": [],
+      "category": [
+        "Misc Important"
+      ],
       "useful": true
     },
     {
       "count": 1,
       "name": "Blue Syringe",
-      "category": [],
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 1",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 2",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 3",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 4",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 5",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Britannia 88 Disk 6",
+      "category": [
+        "Misc Important"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Disk: Know Your Syringes",
+      "category": [
+        "Misc Important"
+      ],
       "useful": true
     },
     {
       "count": 1,
       "name": "Spoons",
       "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 1",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 2",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 3",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 4",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 5",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Britannia 88 Disk 6",
-      "category": [],
-      "useful": true
-    },
-    {
-      "count": 1,
-      "name": "Disk: Know Your Syringes",
-      "category": [],
-      "useful": true
+      "filler": true
     },
     {
       "count": 1,

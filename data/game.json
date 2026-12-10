@@ -5,22 +5,329 @@
   "filler_item_name": "Cotton Swab",
   "starting_items": [
     {
+      "item_categories": ["Unlock Item"],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Operating Room Heart Transplant","Unlock Corridor Heart Transplant"],
       "item_categories": [
-        "Unlock Item"
+        "Scalpels",
+        "Scissors"
       ],
       "random": 1
     },
     {
-      "item_categories": [
-        "Scalpels",
-        "Scissors",
-        "Bone Removal Tools",
-        "Tooth Scrapers"
-      ],
-      "random": 4
+      "if_previous_item": ["Unlock Operating Room Heart Transplant","Unlock Corridor Heart Transplant"],
+      "item_categories": ["Standard Bone Removal Tool"],
+      "random": 1
     },
     {
+      "if_previous_item": ["Unlock Operating Room Double Kidney Transplant","Unlock Corridor Double Kidney Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Straight Scissors",
+        "Angled Scissors",
+        "Kidney Knife",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Operating Room Brain Transplant","Unlock Corridor Brain Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Straight Scissors",
+        "Angled Scissors",
+        "Kidney Knife",
+        "Laser",
+        "Hatchet"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": [
+        "|Unlock Operating Room Brain Transplant| AND (|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|)",
+        "|Unlock Corridor Brain Transplant| AND (|@Scalpels:1| OR |Straight Scissors| OR |Angled Scissors| OR |Kidney Knife|)"
+      ],
+      "item_categories": ["Standard Bone Removal Tool"],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Operating Room Eye Transplant","Unlock Corridor Eye Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Straight Scissors",
+        "Angled Scissors",
+        "Laser",
+        "Hatchet"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Operating Room Teeth Transplant","Unlock Corridor Teeth Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Rounded Scissors",
+        "Straight Scissors",
+        "Angled Scissors",
+        "Sickle Teeth Scraper",
+        "Curved Teeth Scraper",
+        "Straight Teeth Scraper",
+        "Kidney Knife",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Ambulance Heart Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Hatchet",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["|Unlock Ambulance Heart Transplant| AND (|@Scalpels:1| OR |Rounded Scissors|)"],
+      "item_categories": [
+        "Standard Bone Removal Tool",
+        "Ambulance Bone Removal Tool"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Ambulance Double Kidney Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Straight Scissors",
+        "Hatchet",
+        "Kidney Knife",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Ambulance Brain Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Straight Scissors",
+        "Hatchet",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["|Unlock Ambulance Brain Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Straight Scissors|)"],
+      "item_categories": [
+        "Standard Bone Removal Tool",
+        "Ambulance Bone Removal Tool"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Ambulance Eye Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Hatchet",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Ambulance Teeth Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Sickle Teeth Scraper",
+        "Curved Teeth Scraper",
+        "Straight Teeth Scraper",
+        "Laser",
+        "Hatchet"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Space Heart Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["|Unlock Space Heart Transplant| AND (|@Scalpels:1| OR |Rounded Scissors|)"],
+      "item_categories": ["Standard Bone Removal Tool"],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Space Double Kidney Transplant","Unlock Space Brain Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Angled Scissors",
+        "Hatchet",
+        "Kidney Knife",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["|Unlock Space Brain Transplant| AND (|@Scalpels:1| OR |Rounded Scissors| OR |Angled Scissors| OR |Kidney Knife|)"],
+      "items": [
+        "Hammer",
+        "Drill",
+        "Bonesaw",
+        "Buzzsaw",
+        "Oxygen Tank"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["Unlock Space Eye Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Straight Scissors",
+        "Angled Scissors",
+        "Hatchet",
+        "Kidney Knife",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": ["|Unlock Space Eye Transplant| AND (|Hatchet| OR |Laser| OR |Kidney Knife|)"],
+      "items": ["Progressive Writing Tool"]
+    },
+    {
+      "if_previous_item": ["Unlock Space Teeth Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Angled Scissors",
+        "Sickle Teeth Scraper",
+        "Curved Teeth Scraper",
+        "Straight Teeth Scraper",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": [
+        "|Unlock Operating Room Eye Transplant| AND (|Hatchet| OR |Laser|)",
+        "|Unlock Corridor Eye Transplant| AND (|Hatchet| OR |Laser|)",
+        "|Unlock Ambulance Eye Transplant| AND (|Hatchet| OR |Laser|)"
+      ],
+      "items": ["Progressive Writing Tool"]
+    },
+    {
+      "if_previous_item": ["Unlock Operating Room Teeth Transplant","Unlock Corridor Teeth Transplant","Unlock Ambulance Teeth Transplant","Unlock Space Teeth Transplant"],
       "items": ["Tweezers"]
+    },
+    {
+      "if_previous_item": ["Unlock Outer Space Pewdsball Transplant","Unlock Outer Space Birgirspallex Transplant","Unlock Outer Space Gobbleshaft Transplant","Unlock Outer Space Cubed Trangrifier Transplant","Unlock Outer Space Gavichal Transplant","Unlock Outer Space Robbaloraz Transplant"],
+      "items": [
+        "Lancet",
+        "Gut Scalpel",
+        "Heart Scalpel/Eye Scalpel A",
+        "Detachable Scalpel",
+        "Eye Scalpel",
+        "Gullet Knife",
+        "Rounded Scissors",
+        "Angled Scissors",
+        "Kidney Knife",
+        "Hatchet",
+        "Quad Saw",
+        "Laser"
+      ],
+      "random": 1
+    },
+    {
+      "if_previous_item": [
+        "|Unlock Outer Space Pewdsball Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)",
+        "|Unlock Outer Space Birgirspallex Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)",
+        "|Unlock Outer Space Gobbleshaft Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)",
+        "|Unlock Outer Space Cubed Trangrifier Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)",
+        "|Unlock Outer Space Gavichal Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)",
+        "|Unlock Outer Space Robbaloraz Transplant| AND (|Hatchet| OR |Quad Saw| OR |Laser|)"
+      ],
+      "items": [
+        "Hammer",
+        "Drill",
+        "Bonesaw",
+        "Buzzsaw",
+        "Thumper"
+      ],
+      "random": 1
     }
   ]
 }
